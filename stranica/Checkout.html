@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | PRO-SHOP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm px-3 px-lg-5">
+    <div class="container-fluid">
+        <!-- Logo i Ime -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="Produkt.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" width="30" alt="Logo">
+            <span class="logo-text">PRO-SHOP</span>
+        </a>
+
+        <!-- Dugme za mobilni (Hamburger) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Linkovi i Korpa -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-dark" href="Produkt.html">Proizvodi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-dark" href="login.html">Prijava</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold text-dark" href="checkout.html">Plaćanje</a>
+                </li>
+                <li class="nav-item ms-lg-2">
+                    <div class="fw-bold cursor-pointer py-2">
+                        🛒 Korpa <span class="badge" style="background: var(--accent-color);">0</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<div class="container my-5">
+    <div class="row g-4">
+        <!-- Leva strana: Forma -->
+        <div class="col-lg-7">
+            <div class="custom-card">
+                <h4 class="border-bottom pb-2 mb-4 fw-bold">Podaci za isporuku</h4>
+                <form id="checkout-form">
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold">Ime</label>
+                            <input type="text" class="form-control" placeholder="Petar" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold">Prezime</label>
+                            <input type="text" class="form-control" placeholder="Petrović" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Email adresa</label>
+                        <input type="email" class="form-control" placeholder="petar@email.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Ulica i broj</label>
+                        <input type="text" class="form-control" placeholder="Bulevar Kralja Petra 12" required>
+                    </div>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-8">
+                            <label class="form-label small fw-bold">Grad</label>
+                            <input type="text" class="form-control" placeholder="Beograd" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label small fw-bold">Poštanski broj</label>
+                            <input type="text" class="form-control" placeholder="11000" required>
+                        </div>
+                    </div>
+
+                    <h4 class="border-bottom pb-2 mb-3 fw-bold mt-4">Način plaćanja</h4>
+                    <div class="p-3 rounded-2" style="background: #f1f3f5;">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="pay" id="cash" checked>
+                            <label class="form-check-label fw-bold" for="cash">Plaćanje pouzećem (gotovina)</label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Desna strana: Rezime -->
+        <div class="col-lg-5">
+            <div class="custom-card sticky-top" style="top: 100px;">
+                <h4 class="fw-bold mb-4">Tvoja porudžbina</h4>
+                <div class="d-flex justify-content-between mb-3 pb-3 border-bottom small">
+                    <span>Bežične Slušalice Pro (x1)</span>
+                    <span class="fw-bold">5.490 RSD</span>
+                </div>
+                <div class="d-flex justify-content-between mb-3 pb-3 border-bottom small">
+                    <span>Smart Watch V3 (x1)</span>
+                    <span class="fw-bold">10.500 RSD</span>
+                </div>
+                <div class="d-flex justify-content-between mb-3 pb-3 border-bottom small">
+                    <span>Dostava</span>
+                    <span class="text-success fw-bold">BESPLATNA</span>
+                </div>
+                <div class="d-flex justify-content-between fs-4 fw-bold mb-4" style="color: var(--primary-color);">
+                    <span>Ukupno:</span>
+                    <span>15.990 RSD</span>
+                </div>
+                <button type="submit" form="checkout-form" class="btn checkout-btn w-100 py-3 rounded-3">POTVRDI PORUDŽBINU</button>
+                <p class="text-center text-muted x-small mt-3" style="font-size: 0.7rem;">Klikom na dugme potvrđujete uslove korišćenja.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5 text-muted small">
+        <p><strong>TechGear Solutions d.o.o.</strong> | PIB: 109876543 | MB: 20456789</p>
+        <p>Bulevar Inovacija 45, 11000 Beograd, Srbija</p>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

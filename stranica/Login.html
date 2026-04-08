@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prijava | PRO-SHOP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+       body { 
+    height: 100vh; 
+    display: flex; 
+    flex-direction: column; /* Ovo omogućava da header bude gore, a forma ispod njega */
+    justify-content: flex-start; /* Menjamo sa center na flex-start */
+    align-items: center; 
+}
+
+/* Dodajemo razmak da forma dođe u centar nakon headera */
+.custom-card {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+    </style>
+</head>
+<body>
+ <header class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm px-3 px-lg-5 w-100" style="z-index: 1050;">
+    <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="Produkt.html">
+            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" width="30" alt="Logo">
+            <span class="logo-text fw-bold" style="color: var(--primary-color);">PRO-SHOP</span>
+        </a>
+
+        <!-- Hamburger dugme za mobilni -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMeni">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Linkovi -->
+        <div class="collapse navbar-collapse" id="navMeni">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold small" href="Produkt.html">Proizvodi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold small" href="login.html">Prijava</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold small" href="checkout.html">Plaćanje</a>
+                </li>
+                <li class="nav-item">
+                    <div class="nav-link fw-bold cursor-pointer small">
+                        🛒 Korpa <span class="badge" style="background: var(--accent-color);">0</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+
+
+    <a href="Produkt.html" class="text-decoration-none d-flex align-items-center gap-2 mb-4">
+        <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" width="40" alt="Logo">
+        <span class="fs-2 fw-bold text-dark">PRO-SHOP</span>
+    </a>
+
+    <div class="custom-card" style="width: 100%; max-width: 400px;">
+        <h2 class="text-center fw-bold mb-4" style="color: var(--primary-color);">Dobrodošli nazad</h2>
+        <form>
+            <div class="mb-3">
+                <label class="form-label small fw-bold">Email adresa</label>
+                <input type="email" class="form-control p-2" placeholder="vas@email.com" required>
+            </div>
+            <div class="mb-2">
+                <label class="form-label small fw-bold">Lozinka</label>
+                <input type="password" class="form-control p-2" placeholder="••••••••" required>
+            </div>
+            <div class="text-end mb-4">
+                <a href="#" class="small text-decoration-none" style="color: var(--accent-color);">Zaboravili ste lozinku?</a>
+            </div>
+            <button type="submit" class="btn w-100 fw-bold py-2 text-white" style="background: var(--primary-color);">PRIJAVI SE</button>
+        </form>
+        <div class="text-center mt-4 small text-muted">
+            Nemate nalog? <a href="#" class="fw-bold text-decoration-none" style="color: var(--accent-color);">Registrujte se</a>
+        </div>
+    </div>
+
+    <div class="position-absolute bottom-0 mb-3 text-center small text-muted w-100">
+        <strong>TechGear Solutions d.o.o.</strong> | PIB: 109876543 | MB: 20456789 <br>
+        Industrijska zona bb, 11000 Beograd
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
